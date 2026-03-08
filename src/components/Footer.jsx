@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Facebook, Instagram, Twitter, Youtube } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import logoImage from '../assets/logo.jpg'; // Reusing logo
 import qrImage from '../assets/qr.jpg'; // Import custom QR code
 
@@ -42,16 +43,15 @@ const Footer = () => {
                     <div>
                         <h3 className="text-lg font-bold mb-6 border-l-4 border-primary pl-3">Quick Links</h3>
                         <div className="grid grid-cols-2 gap-x-4 gap-y-3 text-sm text-gray-400">
-                            <a href="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Fodder & Medicine</a>
-                            <a href="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Terms & condition</a>
-                            <a href="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> AboutUs</a>
-                            <a href="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Privacy Policy</a>
-                            <a href="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Benefits Of Cow</a>
-                            <a href="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Refund Policy</a>
-                            <a href="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Blog</a>
-                            <a href="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Disclaimer</a>
-                            <a href="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Contact Us</a>
-                            <a href="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Newsletter</a>
+                            <Link to="/" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Home</Link>
+                            <Link to="/about" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> About Us</Link>
+                            <Link to="/gallery" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Gallery</Link>
+                            <Link to="/blog" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Blog</Link>
+                            <Link to="/contact" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Contact Us</Link>
+                            <Link to="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Terms & condition</Link>
+                            <Link to="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Privacy Policy</Link>
+                            <Link to="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Refund Policy</Link>
+                            <Link to="#" className="hover:text-primary transition flex items-center gap-2"><span className="text-primary">»</span> Disclaimer</Link>
                         </div>
                     </div>
 
@@ -98,12 +98,15 @@ const Footer = () => {
                 {/* Copyright */}
                 <div className="border-t border-gray-800 pt-8 text-center text-sm text-gray-500 flex flex-col md:flex-row justify-between items-center">
                     <p>© {new Date().getFullYear()} Shree Jalaram Gau Seva Trust. All Rights Reserved.</p>
-                    
+
                 </div>
             </div>
 
             {/* Scroll to top button placeholder (Optional) */}
-            <button className="fixed bottom-6 right-24 z-50 bg-primary text-white p-3 rounded-md shadow-lg hover:bg-primary-hover transition hidden md:block">
+            <button
+                onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                className="fixed bottom-6 right-24 z-50 bg-primary text-white p-3 rounded-md shadow-lg hover:bg-primary-hover transition hidden md:block"
+            >
                 ↑
             </button>
         </footer>

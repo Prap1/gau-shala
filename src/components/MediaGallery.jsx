@@ -77,7 +77,7 @@ const MediaGallery = () => {
             <div className="py-16 bg-gray-50 border-t border-gray-100">
                 <div className="container">
                     <div className="text-center mb-10">
-                        <h2 className="text-3xl font-bold text-primary inline-block relative">
+                        <h2 className="text-3xl mt-10 font-bold text-primary inline-block relative">
                             Image Gallery
                             <span className="absolute -bottom-2 left-1/4 w-1/2 h-1 bg-primary rounded-full"></span>
                         </h2>
