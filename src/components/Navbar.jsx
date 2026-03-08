@@ -25,7 +25,7 @@ const Navbar = () => {
     ];
 
     return (
-        <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'glass-effect py-2 shadow-md' : 'bg-transparent py-2 md:py-4'}`}>
+        <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'glass-effect py-2 shadow-md' : 'bg-transparent py-2 md:py-4'} ${isOpen ? 'bg-white/90 backdrop-blur-md' : ''}`}>
             <div className="container flex justify-between items-center">
                 <div className="flex items-center gap-2">
                     <img
@@ -68,7 +68,7 @@ const Navbar = () => {
                         initial={{ opacity: 0, height: 0 }}
                         animate={{ opacity: 1, height: 'auto' }}
                         exit={{ opacity: 0, height: 0 }}
-                        className="md:hidden glass-effect border-t border-glass-border overflow-hidden"
+                        className="md:hidden glass-effect border-t border-glass-border overflow-hidden absolute top-full left-0 w-full shadow-lg"
                     >
                         <div className="container py-6 flex flex-col gap-4">
                             {navLinks.map((link) => (

@@ -44,7 +44,7 @@ const Campaigns = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             transition={{ delay: index * 0.1 }}
                             viewport={{ once: true }}
-                            className="bg-white rounded-3xl overflow-hidden shadow-md group hover:shadow-2xl transition-all duration-500"
+                            className="bg-white rounded-3xl overflow-hidden shadow-md group hover:shadow-2xl transition-all duration-500 max-w-md w-full mx-auto"
                         >
                             <div className="relative h-[250px] overflow-hidden">
                                 <img
@@ -62,7 +62,7 @@ const Campaigns = () => {
                                     {camp.title}
                                 </h3>
 
-                                <div className="flex justify-between items-center mb-2 text-sm font-semibold">
+                                <div className="flex flex-wrap justify-between items-center gap-y-2 mb-2 text-sm font-semibold">
                                     <span className="flex items-center gap-1 text-text-light"><TrendingUp size={16} /> ₹{camp.raised} Raised</span>
                                     <span className="flex items-center gap-1 text-text-light"><Users size={16} /> {camp.donors} Donors</span>
                                 </div>

@@ -50,7 +50,7 @@ const WhyThisMatters = () => {
                     </p>
                 </div>
 
-                <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
+                <div className="flex flex-col lg:flex-row items-center justify-between gap-12 pb-28">
 
                     {/* Left Cards */}
                     <div className="flex-1 flex flex-col gap-6 w-full lg:w-auto">
@@ -62,10 +62,10 @@ const WhyThisMatters = () => {
                                 viewport={{ once: true }}
                                 className="bg-white p-6 rounded-xl shadow-md border border-gray-100 flex items-start gap-4 hover:shadow-lg transition-shadow"
                             >
-                                <div className={`p-4 rounded-lg ${reason.bg}`}>
+                                <div className={`p-4 rounded-lg flex-shrink-0 ${reason.bg}`}>
                                     <reason.icon className={reason.color} size={32} />
                                 </div>
-                                <div>
+                                <div className="flex-1 pr-4">
                                     <h3 className="text-primary font-bold text-lg mb-1">{reason.title}</h3>
                                     <p className="text-text-light text-sm leading-relaxed">{reason.desc}</p>
                                 </div>
@@ -78,10 +78,10 @@ const WhyThisMatters = () => {
                         initial={{ opacity: 0, scale: 0.8 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         viewport={{ once: true }}
-                        className="flex-shrink-0 relative"
+                        className="flex-shrink-0 relative order-first lg:order-none mb-8 lg:mb-0"
                     >
                         {/* Using a placeholder SVG cow or high quality transparent PNG if available. Using an unsplash image with rounded corners as fallback */}
-                        <div className="w-[300px] h-[300px] md:w-[400px] md:h-[400px] rounded-full overflow-hidden border-8 border-white shadow-2xl relative z-10">
+                        <div className="w-[250px] h-[250px] sm:w-[300px] sm:h-[300px] md:w-[400px] md:h-[400px] rounded-full overflow-hidden border-8 border-white shadow-2xl relative z-10 mx-auto">
                             <img
                                 src="https://images.unsplash.com/photo-1546445317-29f4545e9d53?q=80&w=800&auto=format&fit=crop"
                                 alt="Rescued Cow"
@@ -89,7 +89,7 @@ const WhyThisMatters = () => {
                             />
                         </div>
                         {/* Decorative circle behind */}
-                        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] md:w-[420px] md:h-[420px] bg-primary/10 rounded-full z-0 blur-2xl"></div>
+                        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[270px] h-[270px] sm:w-[320px] sm:h-[320px] md:w-[420px] md:h-[420px] bg-primary/10 rounded-full z-0 blur-2xl"></div>
                     </motion.div>
 
                     {/* Right Cards */}
@@ -102,7 +102,7 @@ const WhyThisMatters = () => {
                                 viewport={{ once: true }}
                                 className="bg-white p-6 rounded-xl shadow-md border border-gray-100 flex items-start gap-4 hover:shadow-lg transition-shadow"
                             >
-                                <div className={`p-4 rounded-lg ${reason.bg}`}>
+                                <div className={`p-4 rounded-lg flex-shrink-0 ${reason.bg}`}>
                                     <reason.icon className={reason.color} size={32} />
                                 </div>
                                 <div>
